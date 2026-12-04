@@ -233,7 +233,6 @@
     summary { cursor: pointer; font-weight: 600; color: var(--primary-dark); font-size: 0.9rem; }
     .nav-footer { display: flex; justify-content: space-between; margin-top: 1rem; }
 
-    /* Блок оцінювання */
     .grade-panel {
       display: none;
       background: #f0fdf4;
@@ -254,7 +253,6 @@
       font-size: 0.95rem;
     }
 
-    /* Контейнер для друку / PDF */
     #print-report { display: none; }
 
     @media print {
@@ -319,16 +317,16 @@
       <h1>Навчальне дослідження № 2 «Визначення молярного об’єму газів»</h1>
       <p>Проводь досліди у віртуальній лабораторії, обчислюй молярний об’єм, отримуй оцінку та зберігай звіт у PDF.</p>
     </div>
-    <button class="btn-reset" onclick="resetAll()">Скинути роботу ↻</button>
+    <button type="button" class="btn-reset" onclick="resetAll()">Скинути роботу ↻</button>
   </div>
 </header>
 
 <div class="container no-print">
   <div class="tabs">
-    <button class="tab-btn active" onclick="switchTab(0)">1. Підготовка та умови</button>
-    <button class="tab-btn" onclick="switchTab(1)">2. Віртуальна лабораторія</button>
-    <button class="tab-btn" onclick="switchTab(2)">3. Обчислення та діаграма</button>
-    <button class="tab-btn" onclick="switchTab(3)">4. Висновки, оцінка та PDF</button>
+    <button type="button" class="tab-btn active" onclick="switchTab(0)">1. Підготовка та умови</button>
+    <button type="button" class="tab-btn" onclick="switchTab(1)">2. Віртуальна лабораторія</button>
+    <button type="button" class="tab-btn" onclick="switchTab(2)">3. Обчислення та діаграма</button>
+    <button type="button" class="tab-btn" onclick="switchTab(3)">4. Висновки, оцінка та PDF</button>
   </div>
 
   <!-- ЕТАП 1 -->
@@ -339,8 +337,8 @@
       
       <div class="grid-2">
         <div>
-          <label for="student-name">Виконавець / виконавиця (Прізвище, ім’я, клас) *:</label>
-          <input type="text" id="student-name" placeholder="Наприклад: Коваленко Олена, 8-А" />
+          <label for="student-name">Прізвище та ім’я (8 клас) *:</label>
+          <input type="text" id="student-name" placeholder="Наприклад: Коваленко Олена" />
         </div>
         <div>
           <label for="exp-date">Дата виконання:</label>
@@ -349,3 +347,4 @@
       </div>
 
       <div style="margin-top: 1rem;">
+        <label for="hypothesis">Висловіть гіпотезу щодо можливості вимірювання молярного об’єму газу в умовах шкільного кабінету хімії. Які умови та фактори слід урахувати?</label>
